@@ -70,7 +70,8 @@ while true; do
     echo -e "${NC}"
 
     echo -e "${GREEN}[1]${NC} Install Blueprint Framework"
-
+    echo -e "${GREEN}[2]${NC} Blueprint Addon Manager"
+    
     echo ""
     echo -e "${RED}[0]${NC} Exit"
 
@@ -82,6 +83,9 @@ while true; do
     case "$choice" in
         1)
             run_module "blueprint"
+            ;;
+        2)
+            run_module "addon"
             ;;
         0)
             echo "Exiting Rimel Server Installer..."
